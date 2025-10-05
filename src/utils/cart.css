@@ -1,0 +1,14 @@
+
+.cart{ 
+    display: flex;
+    gap: 10px;
+}
+.child-cart{ 
+     color: white;
+    padding: 10px;
+    background-color: greenyellow;
+}
+.cart img{ 
+    width: 150px;
+    height: 150px;
+}
